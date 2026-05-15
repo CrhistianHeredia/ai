@@ -31,7 +31,7 @@
     "type-check": "tsc --build"
   },
   "dependencies": {
-    "@ai-sdk/openai": "4.0.0-canary.58",
+    "@ai-sdk/openai": "4.0.0-canary.59",
     "@modelcontextprotocol/sdk": "^1.26.0",
     "ai": "7.0.0-canary.139",
     "dotenv": "16.4.5",
