@@ -1,5 +1,12 @@
 # @ai-sdk/google-vertex
 
+## 4.0.129
+
+### Patch Changes
+
+- Updated dependencies [6e28d25]
+  - @ai-sdk/anthropic@3.0.78
+
 ## 4.0.128
 
 ### Patch Changes
